@@ -1,0 +1,370 @@
+{
+  "source_readme": "https://github.com/haarnoja/sac#benchmark-results",
+  "google_drive_file_id": "1I0NUrAzU7wwJQiX_MSmr1LvshjDZ4gSh",
+  "archive": "reference/official_gym_v2/20180823-gym-v2-results.zip",
+  "archive_sha256": "1022e10edc2bf0a75d3e2ff7659b4db1f4e7395507c2c4d29a00ceadd565ad38",
+  "experiment_family": "20180823-merge-check-gaussian-1",
+  "important_mismatch": "This archive is Gym-v2 with target_entropy=auto and reward_scale=1.0; it is not the fixed-temperature Gym-v1 experiment plotted in arXiv:1801.01290v2 Figure 1.",
+  "environments": {
+    "Hopper-v5": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "points": 3002,
+      "first_step": 1000,
+      "last_step": 3002000,
+      "variant": {
+        "algorithm_params": {
+          "base_kwargs": {
+            "epoch_length": 1000,
+            "eval_deterministic": true,
+            "eval_n_episodes": 1,
+            "eval_render": false,
+            "n_epochs": 3001,
+            "n_initial_exploration_steps": 1000,
+            "n_train_repeat": 1,
+            "train_every_n_steps": 1
+          },
+          "discount": 0.99,
+          "lr": 0.0003,
+          "reward_scale": 1.0,
+          "store_extra_policy_info": false,
+          "target_entropy": "auto",
+          "target_update_interval": 1,
+          "tau": 0.005
+        },
+        "domain": "hopper",
+        "env_params": {},
+        "exp_name": "merge-check-gaussian-1-0",
+        "git_sha": "3362ff5b74ca98e033d2d7df7ce145fe50e20ed0 variants/fix-master-variants",
+        "mode": "ec2",
+        "policy_params": {
+          "action_prior": "uniform",
+          "hidden_layer_width": 256,
+          "reg": 0.001,
+          "reparameterize": true,
+          "type": "gaussian"
+        },
+        "prefix": "gym/hopper/default",
+        "preprocessor_params": {
+          "function_name": null
+        },
+        "replay_pool_params": {
+          "max_size": 1000000.0
+        },
+        "run_params": {
+          "seed": 1,
+          "snapshot_gap": 600,
+          "snapshot_mode": "gap",
+          "sync_pkl": true
+        },
+        "sampler_params": {
+          "kwargs": {
+            "batch_size": 256,
+            "max_path_length": 1000,
+            "min_pool_size": 1000
+          },
+          "type": "SimpleSampler"
+        },
+        "task": "default",
+        "universe": "gym",
+        "value_fn_params": {
+          "layer_size": 256
+        }
+      },
+      "output_csv": "reference/official_gym_v2/data/Hopper-v5.csv"
+    },
+    "Walker2d-v5": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "points": 3002,
+      "first_step": 1000,
+      "last_step": 3002000,
+      "variant": {
+        "algorithm_params": {
+          "base_kwargs": {
+            "epoch_length": 1000,
+            "eval_deterministic": true,
+            "eval_n_episodes": 1,
+            "eval_render": false,
+            "n_epochs": 3001,
+            "n_initial_exploration_steps": 1000,
+            "n_train_repeat": 1,
+            "train_every_n_steps": 1
+          },
+          "discount": 0.99,
+          "lr": 0.0003,
+          "reward_scale": 1.0,
+          "store_extra_policy_info": false,
+          "target_entropy": "auto",
+          "target_update_interval": 1,
+          "tau": 0.005
+        },
+        "domain": "walker",
+        "env_params": {},
+        "exp_name": "merge-check-gaussian-1-0",
+        "git_sha": "3362ff5b74ca98e033d2d7df7ce145fe50e20ed0 variants/fix-master-variants",
+        "mode": "ec2",
+        "policy_params": {
+          "action_prior": "uniform",
+          "hidden_layer_width": 256,
+          "reg": 0.001,
+          "reparameterize": true,
+          "type": "gaussian"
+        },
+        "prefix": "gym/walker/default",
+        "preprocessor_params": {
+          "function_name": null
+        },
+        "replay_pool_params": {
+          "max_size": 1000000.0
+        },
+        "run_params": {
+          "seed": 1,
+          "snapshot_gap": 1000,
+          "snapshot_mode": "gap",
+          "sync_pkl": true
+        },
+        "sampler_params": {
+          "kwargs": {
+            "batch_size": 256,
+            "max_path_length": 1000,
+            "min_pool_size": 1000
+          },
+          "type": "SimpleSampler"
+        },
+        "task": "default",
+        "universe": "gym",
+        "value_fn_params": {
+          "layer_size": 256
+        }
+      },
+      "output_csv": "reference/official_gym_v2/data/Walker2d-v5.csv"
+    },
+    "HalfCheetah-v5": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "points": 3002,
+      "first_step": 1000,
+      "last_step": 3002000,
+      "variant": {
+        "algorithm_params": {
+          "base_kwargs": {
+            "epoch_length": 1000,
+            "eval_deterministic": true,
+            "eval_n_episodes": 1,
+            "eval_render": false,
+            "n_epochs": 3001,
+            "n_initial_exploration_steps": 10000,
+            "n_train_repeat": 1,
+            "train_every_n_steps": 1
+          },
+          "discount": 0.99,
+          "lr": 0.0003,
+          "reward_scale": 1.0,
+          "store_extra_policy_info": false,
+          "target_entropy": "auto",
+          "target_update_interval": 1,
+          "tau": 0.005
+        },
+        "domain": "half-cheetah",
+        "env_params": {},
+        "exp_name": "merge-check-gaussian-1-0",
+        "git_sha": "3362ff5b74ca98e033d2d7df7ce145fe50e20ed0 variants/fix-master-variants",
+        "mode": "ec2",
+        "policy_params": {
+          "action_prior": "uniform",
+          "hidden_layer_width": 256,
+          "reg": 0.001,
+          "reparameterize": true,
+          "type": "gaussian"
+        },
+        "prefix": "gym/half-cheetah/default",
+        "preprocessor_params": {
+          "function_name": null
+        },
+        "replay_pool_params": {
+          "max_size": 1000000.0
+        },
+        "run_params": {
+          "seed": 1,
+          "snapshot_gap": 2000,
+          "snapshot_mode": "gap",
+          "sync_pkl": true
+        },
+        "sampler_params": {
+          "kwargs": {
+            "batch_size": 256,
+            "max_path_length": 1000,
+            "min_pool_size": 1000
+          },
+          "type": "SimpleSampler"
+        },
+        "task": "default",
+        "universe": "gym",
+        "value_fn_params": {
+          "layer_size": 256
+        }
+      },
+      "output_csv": "reference/official_gym_v2/data/HalfCheetah-v5.csv"
+    },
+    "Ant-v5": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "points": 3002,
+      "first_step": 1000,
+      "last_step": 3002000,
+      "variant": {
+        "algorithm_params": {
+          "base_kwargs": {
+            "epoch_length": 1000,
+            "eval_deterministic": true,
+            "eval_n_episodes": 1,
+            "eval_render": false,
+            "n_epochs": 3001,
+            "n_initial_exploration_steps": 10000,
+            "n_train_repeat": 1,
+            "train_every_n_steps": 1
+          },
+          "discount": 0.99,
+          "lr": 0.0003,
+          "reward_scale": 1.0,
+          "store_extra_policy_info": false,
+          "target_entropy": "auto",
+          "target_update_interval": 1,
+          "tau": 0.005
+        },
+        "domain": "ant",
+        "env_params": {},
+        "exp_name": "merge-check-gaussian-1-0",
+        "git_sha": "3362ff5b74ca98e033d2d7df7ce145fe50e20ed0 variants/fix-master-variants",
+        "mode": "ec2",
+        "policy_params": {
+          "action_prior": "uniform",
+          "hidden_layer_width": 256,
+          "reg": 0.001,
+          "reparameterize": true,
+          "type": "gaussian"
+        },
+        "prefix": "gym/ant/default",
+        "preprocessor_params": {
+          "function_name": null
+        },
+        "replay_pool_params": {
+          "max_size": 1000000.0
+        },
+        "run_params": {
+          "seed": 1,
+          "snapshot_gap": 2000,
+          "snapshot_mode": "gap",
+          "sync_pkl": true
+        },
+        "sampler_params": {
+          "kwargs": {
+            "batch_size": 256,
+            "max_path_length": 1000,
+            "min_pool_size": 1000
+          },
+          "type": "SimpleSampler"
+        },
+        "task": "default",
+        "universe": "gym",
+        "value_fn_params": {
+          "layer_size": 256
+        }
+      },
+      "output_csv": "reference/official_gym_v2/data/Ant-v5.csv"
+    },
+    "Humanoid-v5": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "points": 8112,
+      "first_step": 1000,
+      "last_step": 8112000,
+      "variant": {
+        "algorithm_params": {
+          "base_kwargs": {
+            "epoch_length": 1000,
+            "eval_deterministic": true,
+            "eval_n_episodes": 1,
+            "eval_render": false,
+            "n_epochs": 10001,
+            "n_initial_exploration_steps": 1000,
+            "n_train_repeat": 1,
+            "train_every_n_steps": 1
+          },
+          "discount": 0.99,
+          "lr": 0.0003,
+          "reward_scale": 1.0,
+          "store_extra_policy_info": false,
+          "target_entropy": "auto",
+          "target_update_interval": 1,
+          "tau": 0.005
+        },
+        "domain": "humanoid",
+        "env_params": {},
+        "exp_name": "merge-check-gaussian-1-0",
+        "git_sha": "3362ff5b74ca98e033d2d7df7ce145fe50e20ed0 variants/fix-master-variants",
+        "mode": "ec2",
+        "policy_params": {
+          "action_prior": "uniform",
+          "hidden_layer_width": 256,
+          "reg": 0.001,
+          "reparameterize": true,
+          "type": "gaussian"
+        },
+        "prefix": "gym/humanoid/default",
+        "preprocessor_params": {
+          "function_name": null
+        },
+        "replay_pool_params": {
+          "max_size": 1000000.0
+        },
+        "run_params": {
+          "seed": 1,
+          "snapshot_gap": 2000,
+          "snapshot_mode": "gap",
+          "sync_pkl": true
+        },
+        "sampler_params": {
+          "kwargs": {
+            "batch_size": 256,
+            "max_path_length": 1000,
+            "min_pool_size": 1000
+          },
+          "type": "SimpleSampler"
+        },
+        "task": "default",
+        "universe": "gym",
+        "value_fn_params": {
+          "layer_size": 256
+        }
+      },
+      "output_csv": "reference/official_gym_v2/data/Humanoid-v5.csv"
+    }
+  }
+}

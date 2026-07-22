@@ -1,0 +1,8 @@
+numpy==1.26.4
+matplotlib==3.7.5
+gymnasium[mujoco,other]==1.3.0
+mujoco==3.10.0
+moviepy==2.2.1
+pypdf==6.10.0
+# Install the CUDA build appropriate for the machine. Current env: 2.11.0+cu128
+torch==2.11.0

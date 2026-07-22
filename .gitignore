@@ -1,0 +1,30 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local experiment artifacts: checkpoints, logs, arrays, and full videos
+runs/
+results/
+tmp/
+*.pt
+*.pth
+*.mp4
+*.npy
+*.log
+
+# Large or redistributable source archives; derived reference CSVs stay tracked
+*.zip
+*.tar
+1801.01290v2.pdf
+reference/paper_figure1_vector/source_pdfs/
+
+# Local Codex metadata
+.agents/
+
+# Diagnostics/tests omitted from the minimal public repository
+test_*.py
+benchmark_update.py
+evaluate_checkpoints.py
