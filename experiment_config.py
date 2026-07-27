@@ -38,6 +38,14 @@ ENV_CONFIGS: Dict[str, EnvironmentConfig] = {
     "Humanoid-v5": EnvironmentConfig(
         "Humanoid-v5", "Humanoid-v1", 10_000_000, 20.0, 1_000, 6_734.345221
     ),
+    "Humanoid-rllab": EnvironmentConfig(
+        "Humanoid-rllab",
+        "Humanoid (rllab)",
+        10_000_000,
+        10.0,
+        1_000,
+        5_328.624652,
+    ),
 }
 
 COMMON_HYPERPARAMETERS = {

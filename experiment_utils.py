@@ -31,6 +31,14 @@ def choose_device(requested: str = "auto") -> torch.device:
     return torch.device(requested)
 
 
+def make_environment(env_name: str, **kwargs) -> gym.Env:
+    if env_name == "Humanoid-rllab":
+        from rllab_humanoid import make_rllab_humanoid
+
+        return make_rllab_humanoid(**kwargs)
+    return gym.make(env_name, **kwargs)
+
+
 def build_agent(env: gym.Env, env_name: str, device: torch.device) -> SACAgent:
     config = get_env_config(env_name)
     return SACAgent(
@@ -53,7 +61,7 @@ def evaluate_agent(
     seed: int,
     episodes: int,
 ) -> Tuple[float, float]:
-    env = gym.make(env_name)
+    env = make_environment(env_name)
     returns = []
     try:
         for episode in range(episodes):
@@ -102,7 +110,7 @@ def load_agent_from_checkpoint(
 ) -> Tuple[SACAgent, Dict[str, object]]:
     payload = torch.load(checkpoint_path, map_location=device, weights_only=False)
     env_name = str(payload["env_name"])
-    env = gym.make(env_name)
+    env = make_environment(env_name)
     try:
         agent = build_agent(env, env_name, device)
     finally:

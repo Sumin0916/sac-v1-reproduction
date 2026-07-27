@@ -9,9 +9,11 @@ venv/
 runs/
 results/
 tmp/
+output/
+docs/
+reference/
 *.pt
 *.pth
-*.mp4
 *.npy
 *.log
 
@@ -24,7 +26,21 @@ reference/paper_figure1_vector/source_pdfs/
 # Local Codex metadata
 .agents/
 
-# Diagnostics/tests omitted from the minimal public repository
+# Local analysis, orchestration, rendering, and diagnostics are intentionally
+# omitted from the minimal public snapshot. The files remain available locally.
 test_*.py
 benchmark_update.py
+continue_train.py
+deterministic_sac.py
+evaluate.py
 evaluate_checkpoints.py
+extract_*.py
+FIGURE*.md
+FIVE_HOUR_1M_EXTENSION.md
+IMPLEMENTATION_AUDIT.md
+make_release_figure1.py
+paper_reference.py
+plot_*.py
+record_*.py
+run_*.py
+train_figure2.py

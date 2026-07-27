@@ -25,6 +25,7 @@ from experiment_utils import (
     checkpoint_payload,
     choose_device,
     evaluate_agent,
+    make_environment,
     set_seed,
 )
 from replay_buffer import ReplayBuffer
@@ -93,7 +94,7 @@ def main() -> None:
     if device.type == "cuda":
         torch.set_float32_matmul_precision("high")
 
-    env = gym.make(args.env)
+    env = make_environment(args.env)
     env.action_space.seed(args.seed)
     agent = build_agent(env, args.env, device)
     replay = ReplayBuffer(
@@ -224,7 +225,7 @@ def main() -> None:
                 path = save_checkpoint(step)
                 print(f"[checkpoint] {path}", flush=True)
 
-            if step % args.log_interval == 0:
+            if args.log_interval > 0 and step % args.log_interval == 0:
                 row: Dict[str, object] = {
                     "step": step,
                     "episodes": episode_count,
