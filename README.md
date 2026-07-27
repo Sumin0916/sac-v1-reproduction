@@ -31,20 +31,26 @@ This is a documented warm-start, not a bitwise uninterrupted continuation.
 Ant seed 0 collapsed at the endpoint; it remains included in the mean and blue
 range.
 
-## Early vs. 1M videos
+## Early vs. 1M previews and videos
 
 Each video compares the same training seed and reset seed. Early checkpoints
 were chosen to show a clear performance difference while lasting at least 100
 steps. HalfCheetah uses 0.1M because its 0.4M policy was already strong.
 
-| Benchmark | Early return | 1M return | Video |
-|---|---:|---:|---|
-| Hopper, 0.1M vs. 1M | 318.51 | 3435.09 | [MP4](figure1/videos/hopper.mp4) |
-| Walker2d, 0.1M vs. 1M | 560.31 | 4488.12 | [MP4](figure1/videos/walker2d.mp4) |
-| HalfCheetah, 0.1M vs. 1M | 4558.01 | 12073.77 | [MP4](figure1/videos/halfcheetah.mp4) |
-| Ant, 0.1M vs. 1M | 748.29 | 5710.11 | [MP4](figure1/videos/ant.mp4) |
-| Humanoid (Gym), 0.2M vs. 1M | 516.16 | 5694.67 | [MP4](figure1/videos/humanoid-gym.mp4) |
-| Humanoid (rllab), 0.1M vs. 1M | 44.39 | 236.90 | [MP4](figure1/videos/humanoid-rllab.mp4) |
+| Hopper | Walker2d |
+|---|---|
+| ![Hopper early vs. 1M](figure1/gifs/hopper.gif) | ![Walker2d early vs. 1M](figure1/gifs/walker2d.gif) |
+| 0.1M: 318.51 / 1M: 3435.09<br>[Original MP4](figure1/videos/hopper.mp4) | 0.1M: 560.31 / 1M: 4488.12<br>[Original MP4](figure1/videos/walker2d.mp4) |
+
+| HalfCheetah | Ant |
+|---|---|
+| ![HalfCheetah early vs. 1M](figure1/gifs/halfcheetah.gif) | ![Ant early vs. 1M](figure1/gifs/ant.gif) |
+| 0.1M: 4558.01 / 1M: 12073.77<br>[Original MP4](figure1/videos/halfcheetah.mp4) | 0.1M: 748.29 / 1M: 5710.11<br>[Original MP4](figure1/videos/ant.mp4) |
+
+| Humanoid (Gym) | Humanoid (rllab, 21 DoF) |
+|---|---|
+| ![Humanoid Gym early vs. 1M](figure1/gifs/humanoid-gym.gif) | ![Humanoid rllab early vs. 1M](figure1/gifs/humanoid-rllab.gif) |
+| 0.2M: 516.16 / 1M: 5694.67<br>[Original MP4](figure1/videos/humanoid-gym.mp4) | 0.1M: 44.39 / 1M: 236.90<br>[Original MP4](figure1/videos/humanoid-rllab.mp4) |
 
 The vector figure is also available as
 [`figure1/figure1.pdf`](figure1/figure1.pdf), and exact endpoint values are in
